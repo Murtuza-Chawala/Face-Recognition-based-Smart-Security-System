@@ -1,33 +1,27 @@
-# Face-Recognition-based-secured-login-system
-#### Prevent Unauthorized access to your machine by this amazing piece of code which will not allow any hacker to manually enter your system even if he knows your password using face recognition techniques along with whatsapp,mail and audiobot functionalities.
+# Face Recognition Alert Prototype
 
-#### Walkthrough of this system
-##### 1.) This system is activated every time the system is booted and uses face_recognition to identify whether the person trying to open the machine is you or someone else.
-##### 2.) If it detects and recognises your face then an audio bot will welcome you and the system will close.
-###### My face correctly detected (*This is for testing purpose only)
-![](Screenshot%20from%202019-09-22%2014-01-07.png)
+> A historical prototype that explores webcam-based recognition and email or WhatsApp notifications.
 
-##### 3.) Else if the system cannot recognise your face for few seconds then : 
+**Category:** Computer vision  
+**Stack:** Python · OpenCV · face recognition · notifications  
+**Status:** Historical learning project / prototype
 
-##### a) You will get a whatsapp message on your number alerting you about the hack 
+## What this project explores
 
-###### I get a whatsapp alert
-![](whatsapp.png)
+- Recognition workflow
+- Notification integration
+- Event handling
 
-##### b) You will get an email on your mail updating you about the person who is trying to hack your machine by sending his/her photo with a timestamp.
+## Explore the implementation
 
-##### The email 
-![](Screenshot%20from%202019-09-22%2014-06-18.png)
+- [Project - Face Recognition based secured login.ipynb](Project%20-%20Face%20Recognition%20based%20secured%20login.ipynb)
 
-##### The picture of the hacker with the metadata
-![](Screenshot%20from%202019-09-22%2014-09-57.png)
+Open the notebook in GitHub to inspect the code and any saved outputs. To run locally, use Jupyter and install the imports required by the notebook. Older dependency versions may need adjustments.
 
-##### c)An audio bot warning the hacker will be played.
+## Prototype boundary
 
-###### The warning message
-![](Screenshot%20from%202019-09-22%2014-16-01.png)
+This is an educational demonstration, not an operating-system security control. Recognition errors and spoofing are possible. Do not enable shutdown/alert actions without understanding the code and use consented or synthetic images only. Credentials belong outside source control; the demo screenshots have been redacted.
 
-##### d)The system will shut down.
+---
 
-### Stay safe,stay happy.
-### Learn,Code,Share => Thank you..!!
+[More projects by Murtuza Chawala](https://github.com/Murtuza-Chawala?tab=repositories)
